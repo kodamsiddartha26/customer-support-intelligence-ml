@@ -1,12 +1,4 @@
 
-# Customer Support Intelligence ML
-
-## 🚀 Live Project Links
-
-- **Live Dashboard:** https://kodamsiddartha26.github.io/customer-support-intelligence-ml/
-- **Backend API:** https://customer-support-intelligence-ml.onrender.com/
-- **API Documentation:** https://customer-support-intelligence-ml.onrender.com/docs
-
 # Customer Support Intelligence – Machine Learning Project
 
 ## Project Overview
@@ -14,6 +6,12 @@
 Customer Support Intelligence is a machine learning project designed to analyze customer support tickets and generate insights that can help businesses understand customer satisfaction, estimate ticket resolution intervals, and segment customers based on their support interactions.
 
 The project includes machine learning models, data preprocessing, customer segmentation, a FastAPI backend, and an interactive web dashboard.
+
+## 🚀 Live Project Links
+
+- **Live Dashboard:** https://kodamsiddartha26.github.io/customer-support-intelligence-ml/
+- **Backend API:** https://customer-support-intelligence-ml.onrender.com/
+- **API Documentation:** https://customer-support-intelligence-ml.onrender.com/docs
 
 ## Business Problems
 
@@ -50,6 +48,11 @@ customer-support-ml/
 │   ├── style.css
 │   └── script.js
 │
+├── docs/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
 ├── models/
 │   ├── satisfaction_model.pkl
 │   ├── satisfaction_logistic_model.pkl
@@ -76,16 +79,19 @@ customer-support-ml/
 ## Machine Learning Models
 
 ### 1. Customer Satisfaction Prediction
+
 - Random Forest Classifier
 - Logistic Regression
 - Majority-class baseline comparison
 
 ### 2. Resolution Interval Prediction
+
 - Ridge Regression
 - Median baseline comparison
 - MAE, RMSE and R² evaluation metrics
 
 ### 3. Customer Segmentation
+
 - K-Means Clustering
 - StandardScaler
 - SimpleImputer
@@ -128,7 +134,7 @@ Available endpoints:
 - `POST /predict/satisfaction` – Customer satisfaction prediction
 - `POST /predict/resolution` – Resolution interval estimation
 
-Interactive API documentation is available at `/docs` when the backend is running.
+Interactive API documentation is available at `/docs`.
 
 ## Installation and Execution
 
@@ -199,4 +205,4 @@ Make sure the backend is running before testing predictions.
 
 ## Author
 
-**Customer Support Intelligence
+**Customer Support Intelligence**
