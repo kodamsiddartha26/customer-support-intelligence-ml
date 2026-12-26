@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Customer Support Intelligence</h1>
+            <p>AI-powered customer support analytics platform</p>
+        </div>
+        <span class="status">ML Dashboard</span>
+    </header>
+
+    <nav class="navbar">
+        <a href="#overview">Overview</a>
+        <a href="#predictions">Predictions</a>
+        <a href="#segmentation">Segmentation</a>
+        <a href="#analytics">Analytics</a>
+    </nav>
+
+    <main class="container">
+
+        <section id="overview">
+            <h2>Dashboard Overview</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Customers</h3>
+                    <p>8,320</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Satisfaction Records</h3>
+                    <p>2,769</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Valid Resolution Records</h3>
+                    <p>1,404</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Customer Segments</h3>
+                    <p>3</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="predictions">
+            <h2>ML Predictions</h2>
+
+            <div class="prediction-grid">
+
+                <div class="panel">
+                    <h3>Customer Satisfaction Prediction</h3>
+
+                    <label>Customer Age</label>
+                    <input type="number" id="age" min="1" max="120"
+                        placeholder="Enter customer age">
+
+                    <label>Ticket Type</label>
+                    <select id="ticketType">
+                        <option value="Billing">Billing</option>
+                        <option value="Technical">Technical</option>
+                        <option value="Refund">Refund</option>
+                        <option value="Cancellation">Cancellation</option>
+                        <option value="Product inquiry">Product inquiry</option>
+                    </select>
+
+                    <label>Ticket Priority</label>
+                    <select id="priority">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                        <option value="Critical">Critical</option>
+                    </select>
+
+                    <button onclick="predictSatisfaction()">
+                        Predict Satisfaction
+                    </button>
+
+                    <p id="satisfactionResult" class="result"></p>
+                </div>
+
+                <div class="panel">
+                    <h3>Resolution Interval Prediction</h3>
+
+                    <p>Estimate the interval between first response and resolution.</p>
+
+                    <label>Customer Age</label>
+                    <input type="number" id="resolutionAge"
+                        placeholder="Enter customer age">
+
+                    <label>Ticket Priority</label>
+                    <select id="resolutionPriority">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                        <option value="Critical">Critical</option>
+                    </select>
+
+                    <button onclick="predictResolution()">
+                        Estimate Resolution Interval
+                    </button>
+
+                    <p id="resolutionResult" class="result"></p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="segmentation">
+            <h2>Customer Segmentation</h2>
+
+            <div class="panel">
+                <canvas id="segmentChart"></canvas>
+            </div>
+        </section>
+
+        <section id="analytics">
+            <h2>Project Information</h2>
+
+            <div class="panel">
+                <p><strong>Algorithm 1:</strong> Random Forest / Logistic Regression</p>
+                <p><strong>Algorithm 2:</strong> Ridge Regression</p>
+                <p><strong>Algorithm 3:</strong> K-Means Clustering</p>
+                <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
+                <p><strong>Backend:</strong> FastAPI (integration to follow)</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Customer Support Intelligence | Machine Learning Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
