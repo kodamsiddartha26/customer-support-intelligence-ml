@@ -6,7 +6,6 @@ async function predictSatisfaction() {
     const age = document.getElementById("age").value;
     const ticketType = document.getElementById("ticketType").value;
     const priority = document.getElementById("priority").value;
-
     const result = document.getElementById("satisfactionResult");
 
     if (!age || age < 1 || age > 120) {
@@ -35,9 +34,12 @@ async function predictSatisfaction() {
             throw new Error(data.detail || "Prediction failed");
         }
 
-        result.textContent = `Predicted satisfaction: ${data.prediction}`;
+        result.textContent =
+            `Predicted satisfaction: ${data.prediction}`;
+
     } catch (error) {
-        result.textContent = "Backend unavailable. Please start the API.";
+        console.error("Satisfaction API Error:", error);
+        result.textContent = `Error: ${error.message}`;
     }
 }
 
@@ -46,7 +48,6 @@ async function predictSatisfaction() {
 async function predictResolution() {
     const age = document.getElementById("resolutionAge").value;
     const priority = document.getElementById("resolutionPriority").value;
-
     const result = document.getElementById("resolutionResult");
 
     if (!age || age < 1 || age > 120) {
@@ -76,8 +77,10 @@ async function predictResolution() {
 
         result.textContent =
             `Estimated response-to-resolution interval: ${data.prediction} hours`;
+
     } catch (error) {
-        result.textContent = "Backend unavailable. Please start the API.";
+        console.error("Resolution API Error:", error);
+        result.textContent = `Error: ${error.message}`;
     }
 }
 
@@ -85,35 +88,38 @@ async function predictResolution() {
 // Customer segmentation chart
 const chartElement = document.getElementById("segmentChart");
 
-new Chart(chartElement, {
-    type: "doughnut",
-    data: {
-        labels: [
-            "Low Engagement",
-            "Medium Engagement",
-            "High Engagement"
-        ],
-        datasets: [{
-            label: "Customers",
-            data: [4217, 3966, 137],
-            backgroundColor: [
-                "#2563eb",
-                "#0d9488",
-                "#f59e0b"
+if (chartElement) {
+    new Chart(chartElement, {
+        type: "doughnut",
+        data: {
+            labels: [
+                "Low Engagement",
+                "Medium Engagement",
+                "High Engagement"
             ],
-            borderWidth: 2
-        }]
-    },
-    options: {
-        responsive: true,
-        plugins: {
-            legend: {
-                position: "bottom"
-            },
-            title: {
-                display: true,
-                text: "Customer Segment Distribution"
+            datasets: [{
+                label: "Customers",
+                data: [4217, 3966, 137],
+                backgroundColor: [
+                    "#2563eb",
+                    "#0d9488",
+                    "#f59e0b"
+                ],
+                borderWidth: 2
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: "bottom"
+                },
+                title: {
+                    display: true,
+                    text: "Customer Segment Distribution"
+                }
             }
         }
-    }
-});
+    });
+}
+
