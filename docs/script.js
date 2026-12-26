@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://customer-support-api.onrender.com";
 
 // Customer satisfaction prediction
 async function predictSatisfaction() {
