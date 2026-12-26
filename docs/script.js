@@ -1,5 +1,5 @@
 
-const API_URL = "https://customer-support-api.onrender.com";
+const API_URL = "https://customer-support-intelligence-ml.onrender.com";
 
 // Customer satisfaction prediction
 async function predictSatisfaction() {
