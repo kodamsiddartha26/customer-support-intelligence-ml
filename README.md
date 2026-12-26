@@ -1,3 +1,12 @@
+
+# Customer Support Intelligence ML
+
+## 🚀 Live Project Links
+
+- **Live Dashboard:** https://kodamsiddartha26.github.io/customer-support-intelligence-ml/
+- **Backend API:** https://customer-support-intelligence-ml.onrender.com/
+- **API Documentation:** https://customer-support-intelligence-ml.onrender.com/docs
+
 # Customer Support Intelligence – Machine Learning Project
 
 ## Project Overview
